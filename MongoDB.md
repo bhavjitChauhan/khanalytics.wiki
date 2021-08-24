@@ -3,7 +3,7 @@ db.createCollection(<name>, {
    validator: {
       $jsonSchema: {
          bsonType: "object",
-         required: [ "program_id", "timestamp", "votes", "forks" ],
+         required: [ "program_id", "timestamp", "rank", "votes", "forks" ],
          properties: {
             program_id: {
                bsonType: "string",
@@ -12,6 +12,10 @@ db.createCollection(<name>, {
             timestamp: {
                bsonType: "string",
                description: "must be a string and is required"
+            },
+            rank: {
+               bsonType: "int",
+               description: "must be an integer and is required"
             },
             votes: {
                bsonType: "int",
