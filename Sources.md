@@ -1,0 +1,4 @@
+- https://github.com/MatthiasSaihttam/hotlist-snapshots
+- https://github.com/birdofblue/KAHotlistData
+- https://github.com/MrMagma/KA-Hotlist-Data
+- https://github.com/MoDavid15/KA-CS-Project-Stats
