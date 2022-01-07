@@ -1,4 +1,11 @@
-- https://github.com/MatthiasSaihttam/hotlist-snapshots
-- https://github.com/birdofblue/KAHotlistData
-- https://github.com/MrMagma/KA-Hotlist-Data
-- https://github.com/MoDavid15/KA-CS-Project-Stats
+
+| Repository | <span title="Start of data collection (ISO 8601)">Begin</span> | <span title="Ending of data collection (ISO 8601)">End</span> | Duration (days) | <span title="Number of programs fetched form the Hotlist">Snapshot Size (programs)</span> | <span title="How often data was fetched from the Hotlist">Frequency (hours)</span>
+|--|--|--|--|--|--|
+| [KA-Hotlist-Data](https://github.com/MrMagma/KA-Hotlist-Data) | `2016-04-07T17:00:00.000Z` | `2016-07-19T17:00:00.000Z` | 103 | 20 | 24
+| [hotlist-snapshots](https://github.com/MatthiasPortzel/hotlist-snapshots) | `2016-12-10T01:36:35.000Z` | `2017-05-17T00:08:08.000Z` | 157| 50 | 2
+| [KAHotlistData](https://github.com/birdofblue/KAHotlistData) | `2020-10-21T07:00:00.000Z` | `2021-01-03T08:00:00.000Z` | 74| 30 | 24
+
+Other sources that haven't yet been grandfathered into the database:
+ - [KA-CS-Project-Stats](https://github.com/MoDavid15/KA-CS-Project-Stats)
+ - [Hotlist Tracker](https://khanacademy.org/cs/i/6370737303928832)
+ - [Hotlist Monitor](https://khanacademy.org/cs/-/5350174314414080)
