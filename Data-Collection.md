@@ -1,5 +1,3 @@
-# Changes
-
 ### Updates
 As of August 18th, 2021 at 02:00 UTC, the recording of the following properties was started:
 
