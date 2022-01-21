@@ -1,18 +1,3 @@
-### Updates
-As of August 18th, 2021 at 02:00 UTC, the recording of the following properties was started:
-
- - `program_id`
- - `timestamp`
- - `rank`
- - `votes`
- - `forks`
-
-As of January 20th, 2022 at 04:00 UTC, the recording of the following properties was started:
-
- - `comments`
- - `commentVotes`
- - `replies`
-
 ### Technical
 | <span title="Start of data collection (ISO 8601)">Begin</span>  | <span title="Number of programs fetched form the Hotlist">Snapshot Size (programs)</span> | <span title="How often data was fetched from the Hotlist">Frequency (hours)</span>
 |--|--|--|
