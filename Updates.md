@@ -1,0 +1,21 @@
+### January 21 2022
+
+An outage occurred from January 20th 09:00 UTC to January 21st 14:00 UTC.
+
+### January 20 2022
+
+As of January 20th, 2022 at 04:00 UTC, the recording of the following properties was started:
+
+ - `comments`
+ - `commentVotes`
+ - `replies`
+
+### August 18 2021
+
+As of August 18th, 2021 at 02:00 UTC, the recording of the following properties was started:
+
+ - `program_id`
+ - `timestamp`
+ - `rank`
+ - `votes`
+ - `forks`
