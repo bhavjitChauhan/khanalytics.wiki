@@ -5,7 +5,7 @@
 | [hotlist-snapshots](https://github.com/MatthiasPortzel/hotlist-snapshots) | `2016-12-10T01:36:35.000Z` | `2017-05-17T00:08:08.000Z` | 157| 50 | 2
 | [KAHotlistData](https://github.com/birdofblue/KAHotlistData) | `2020-10-21T07:00:00.000Z` | `2021-01-03T08:00:00.000Z` | 74| 30 | 24
 
-Other sources that haven't yet been grandfathered into the database:
+Other sources that haven't yet been analyzed or are incomplete:
  - [KA-CS-Project-Stats](https://github.com/MoDavid15/KA-CS-Project-Stats)
  - [Hotlist Tracker](https://khanacademy.org/cs/i/6370737303928832)
  - [Hotlist Monitor](https://khanacademy.org/cs/-/5350174314414080)
