@@ -1,7 +1,7 @@
 ### Technical
-| <span title="Start of data collection (ISO 8601)">Begin</span>  | <span title="Number of programs fetched form the Hotlist">Snapshot Size (programs)</span> | <span title="How often data was fetched from the Hotlist">Frequency (hours)</span>
-|--|--|--|
-| `2021-08-18T06:00:02.000Z` | 100 | 1
+| <span title="Start of data collection (ISO 8601)">Begin</span>  | <span title="Number of programs fetched form the Hotlist">Snapshot Size (programs)</span> | <span title="How often data was fetched from the Hotlist">Frequency (hours)</span> | Size per Entry (bytes)
+|--|--|--|--|
+| `2021-08-18T06:00:02.000Z` | 100 | 1 | 163
 
 
 ### Schema
