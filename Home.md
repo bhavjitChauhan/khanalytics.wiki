@@ -1,1 +1,1 @@
-Welcome to the khan-academy-trends wiki!
+Welcome to the Khanalytics wiki!
