@@ -1,3 +1,6 @@
+### November 22 2022
+An outage occurred from November 21st 21:00 UTC to November 22nd 12:00 UTC.
+
 ### May 27 2022
 An outage occurred from May 25th 18:00 UTC to May 28th 06:00 UTC.
 
